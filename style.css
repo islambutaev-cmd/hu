@@ -1,0 +1,65 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f7f7f7;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    overflow-x: hidden;
+}
+.container {
+    padding: 25px;
+}
+h1 {
+    font-size: 2.3em;
+    color: #b89d53;
+    letter-spacing: 1.5px;
+    animation: fadeIn 2s ease;
+}
+.subtitle {
+    font-size: 1.1em;
+    color: #666;
+    margin-bottom: 25px;
+}
+.countdown {
+    margin: 35px 0;
+}
+#timer {
+    font-size: 1.6em;
+    color: #111;
+    margin-top: 10px;
+}
+.calendar {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 25px auto;
+    width: 220px;
+    background: #fff;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.08);
+    position: relative;
+}
+.calendar-mark {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 12px;
+    height: 12px;
+    background: #b89d53;
+    border-radius: 50%;
+}
+iframe {
+    width: 100%;
+    height: 250px;
+    border: none;
+    margin-top: 30px;
+    border-radius: 10px;
+}
+.fade-in {
+    animation: fadeIn 1.5s ease-in-out;
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
